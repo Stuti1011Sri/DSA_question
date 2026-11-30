@@ -136,6 +136,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Stuti1011Sri/DSA_question/tree/master/0387-first-unique-character-in-a-string) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/Stuti1011Sri/DSA_question/tree/master/1512-number-of-good-pairs) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/Stuti1011Sri/DSA_question/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2965-find-missing-and-repeated-values](https://github.com/Stuti1011Sri/DSA_question/tree/master/2965-find-missing-and-repeated-values) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Stuti1011Sri/DSA_question/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Bit Manipulation
@@ -156,6 +157,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Stuti1011Sri/DSA_question/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/Stuti1011Sri/DSA_question/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/Stuti1011Sri/DSA_question/tree/master/0680-valid-palindrome-ii) |
+| [1832-check-if-the-sentence-is-pangram](https://github.com/Stuti1011Sri/DSA_question/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Greedy
 |  |
 | ------- |
