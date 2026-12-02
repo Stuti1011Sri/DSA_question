@@ -33,6 +33,7 @@
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Stuti1011Sri/DSA_question/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/1470-shuffle-the-array) |
 | [1512-number-of-good-pairs](https://github.com/Stuti1011Sri/DSA_question/tree/master/1512-number-of-good-pairs) |
+| [1572-matrix-diagonal-sum](https://github.com/Stuti1011Sri/DSA_question/tree/master/1572-matrix-diagonal-sum) |
 | [1652-defuse-the-bomb](https://github.com/Stuti1011Sri/DSA_question/tree/master/1652-defuse-the-bomb) |
 | [1732-find-the-highest-altitude](https://github.com/Stuti1011Sri/DSA_question/tree/master/1732-find-the-highest-altitude) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -121,6 +122,7 @@
 | ------- |
 | [0832-flipping-an-image](https://github.com/Stuti1011Sri/DSA_question/tree/master/0832-flipping-an-image) |
 | [0867-transpose-matrix](https://github.com/Stuti1011Sri/DSA_question/tree/master/0867-transpose-matrix) |
+| [1572-matrix-diagonal-sum](https://github.com/Stuti1011Sri/DSA_question/tree/master/1572-matrix-diagonal-sum) |
 | [2965-find-missing-and-repeated-values](https://github.com/Stuti1011Sri/DSA_question/tree/master/2965-find-missing-and-repeated-values) |
 ## Simulation
 |  |
