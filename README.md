@@ -28,6 +28,7 @@
 | [0867-transpose-matrix](https://github.com/Stuti1011Sri/DSA_question/tree/master/0867-transpose-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0977-squares-of-a-sorted-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/Stuti1011Sri/DSA_question/tree/master/0989-add-to-array-form-of-integer) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Stuti1011Sri/DSA_question/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Stuti1011Sri/DSA_question/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Stuti1011Sri/DSA_question/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Stuti1011Sri/DSA_question/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
@@ -94,6 +95,7 @@
 | [0189-rotate-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/0268-missing-number) |
 | [0989-add-to-array-form-of-integer](https://github.com/Stuti1011Sri/DSA_question/tree/master/0989-add-to-array-form-of-integer) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Stuti1011Sri/DSA_question/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Stuti1011Sri/DSA_question/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Stuti1011Sri/DSA_question/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Stuti1011Sri/DSA_question/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
@@ -187,6 +189,7 @@
 | ------- |
 | [0011-container-with-most-water](https://github.com/Stuti1011Sri/DSA_question/tree/master/0011-container-with-most-water) |
 | [0680-valid-palindrome-ii](https://github.com/Stuti1011Sri/DSA_question/tree/master/0680-valid-palindrome-ii) |
+| [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Stuti1011Sri/DSA_question/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 ## Dynamic Programming
 |  |
 | ------- |
