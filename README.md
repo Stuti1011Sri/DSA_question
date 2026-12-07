@@ -127,6 +127,7 @@
 | [0069-sqrtx](https://github.com/Stuti1011Sri/DSA_question/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Stuti1011Sri/DSA_question/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Stuti1011Sri/DSA_question/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Stuti1011Sri/DSA_question/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Stuti1011Sri/DSA_question/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0374-guess-number-higher-or-lower](https://github.com/Stuti1011Sri/DSA_question/tree/master/0374-guess-number-higher-or-lower) |
@@ -248,5 +249,6 @@
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Stuti1011Sri/DSA_question/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Stuti1011Sri/DSA_question/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
