@@ -41,6 +41,7 @@
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Stuti1011Sri/DSA_question/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/1470-shuffle-the-array) |
 | [1512-number-of-good-pairs](https://github.com/Stuti1011Sri/DSA_question/tree/master/1512-number-of-good-pairs) |
+| [1539-kth-missing-positive-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/1539-kth-missing-positive-number) |
 | [1572-matrix-diagonal-sum](https://github.com/Stuti1011Sri/DSA_question/tree/master/1572-matrix-diagonal-sum) |
 | [1652-defuse-the-bomb](https://github.com/Stuti1011Sri/DSA_question/tree/master/1652-defuse-the-bomb) |
 | [1732-find-the-highest-altitude](https://github.com/Stuti1011Sri/DSA_question/tree/master/1732-find-the-highest-altitude) |
@@ -136,6 +137,7 @@
 | [0374-guess-number-higher-or-lower](https://github.com/Stuti1011Sri/DSA_question/tree/master/0374-guess-number-higher-or-lower) |
 | [0441-arranging-coins](https://github.com/Stuti1011Sri/DSA_question/tree/master/0441-arranging-coins) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Stuti1011Sri/DSA_question/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [1539-kth-missing-positive-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/1539-kth-missing-positive-number) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Divide and Conquer
 |  |
