@@ -94,6 +94,7 @@
 | [0007-reverse-integer](https://github.com/Stuti1011Sri/DSA_question/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/Stuti1011Sri/DSA_question/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Stuti1011Sri/DSA_question/tree/master/0067-add-binary) |
+| [0069-sqrtx](https://github.com/Stuti1011Sri/DSA_question/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/0268-missing-number) |
 | [0989-add-to-array-form-of-integer](https://github.com/Stuti1011Sri/DSA_question/tree/master/0989-add-to-array-form-of-integer) |
@@ -123,6 +124,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/Stuti1011Sri/DSA_question/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Stuti1011Sri/DSA_question/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Stuti1011Sri/DSA_question/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Stuti1011Sri/DSA_question/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0268-missing-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Stuti1011Sri/DSA_question/tree/master/0349-intersection-of-two-arrays) |
@@ -238,4 +240,8 @@
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Stuti1011Sri/DSA_question/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
