@@ -97,6 +97,7 @@
 | [0069-sqrtx](https://github.com/Stuti1011Sri/DSA_question/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/Stuti1011Sri/DSA_question/tree/master/0367-valid-perfect-square) |
 | [0989-add-to-array-form-of-integer](https://github.com/Stuti1011Sri/DSA_question/tree/master/0989-add-to-array-form-of-integer) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Stuti1011Sri/DSA_question/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Stuti1011Sri/DSA_question/tree/master/1252-cells-with-odd-values-in-a-matrix) |
@@ -130,6 +131,7 @@
 | [0278-first-bad-version](https://github.com/Stuti1011Sri/DSA_question/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/Stuti1011Sri/DSA_question/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Stuti1011Sri/DSA_question/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0367-valid-perfect-square](https://github.com/Stuti1011Sri/DSA_question/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/Stuti1011Sri/DSA_question/tree/master/0374-guess-number-higher-or-lower) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Stuti1011Sri/DSA_question/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/2089-find-target-indices-after-sorting-array) |
