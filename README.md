@@ -32,6 +32,7 @@
 | [0867-transpose-matrix](https://github.com/Stuti1011Sri/DSA_question/tree/master/0867-transpose-matrix) |
 | [0977-squares-of-a-sorted-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0977-squares-of-a-sorted-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/Stuti1011Sri/DSA_question/tree/master/0989-add-to-array-form-of-integer) |
+| [1095-find-in-mountain-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/1095-find-in-mountain-array) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Stuti1011Sri/DSA_question/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Stuti1011Sri/DSA_question/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Stuti1011Sri/DSA_question/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -142,6 +143,7 @@
 | [0441-arranging-coins](https://github.com/Stuti1011Sri/DSA_question/tree/master/0441-arranging-coins) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Stuti1011Sri/DSA_question/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1095-find-in-mountain-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/1095-find-in-mountain-array) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Stuti1011Sri/DSA_question/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/1539-kth-missing-positive-number) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -264,8 +266,10 @@
 | ------- |
 | [0278-first-bad-version](https://github.com/Stuti1011Sri/DSA_question/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/Stuti1011Sri/DSA_question/tree/master/0374-guess-number-higher-or-lower) |
+| [1095-find-in-mountain-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/1095-find-in-mountain-array) |
 ## Ternary Search
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1095-find-in-mountain-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/1095-find-in-mountain-array) |
 <!---LeetCode Topics End-->
