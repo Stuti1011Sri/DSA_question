@@ -27,6 +27,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Stuti1011Sri/DSA_question/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Stuti1011Sri/DSA_question/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/0414-third-maximum-number) |
+| [0540-single-element-in-a-sorted-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0540-single-element-in-a-sorted-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Stuti1011Sri/DSA_question/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0832-flipping-an-image](https://github.com/Stuti1011Sri/DSA_question/tree/master/0832-flipping-an-image) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -145,6 +146,7 @@
 | [0367-valid-perfect-square](https://github.com/Stuti1011Sri/DSA_question/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/Stuti1011Sri/DSA_question/tree/master/0374-guess-number-higher-or-lower) |
 | [0441-arranging-coins](https://github.com/Stuti1011Sri/DSA_question/tree/master/0441-arranging-coins) |
+| [0540-single-element-in-a-sorted-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0540-single-element-in-a-sorted-array) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/Stuti1011Sri/DSA_question/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1095-find-in-mountain-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/1095-find-in-mountain-array) |
