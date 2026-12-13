@@ -20,6 +20,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Stuti1011Sri/DSA_question/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0162-find-peak-element](https://github.com/Stuti1011Sri/DSA_question/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Stuti1011Sri/DSA_question/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0169-majority-element](https://github.com/Stuti1011Sri/DSA_question/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Stuti1011Sri/DSA_question/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Stuti1011Sri/DSA_question/tree/master/0219-contains-duplicate-ii) |
@@ -89,6 +90,7 @@
 | [0016-3sum-closest](https://github.com/Stuti1011Sri/DSA_question/tree/master/0016-3sum-closest) |
 | [0075-sort-colors](https://github.com/Stuti1011Sri/DSA_question/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/Stuti1011Sri/DSA_question/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Stuti1011Sri/DSA_question/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Stuti1011Sri/DSA_question/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/0268-missing-number) |
@@ -161,6 +163,7 @@
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Stuti1011Sri/DSA_question/tree/master/0004-median-of-two-sorted-arrays) |
 | [0053-maximum-subarray](https://github.com/Stuti1011Sri/DSA_question/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/Stuti1011Sri/DSA_question/tree/master/0169-majority-element) |
 ## Matrix
 |  |
 | ------- |
@@ -182,6 +185,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Stuti1011Sri/DSA_question/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Stuti1011Sri/DSA_question/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Stuti1011Sri/DSA_question/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Stuti1011Sri/DSA_question/tree/master/0219-contains-duplicate-ii) |
@@ -252,6 +256,7 @@
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Stuti1011Sri/DSA_question/tree/master/0169-majority-element) |
 | [0387-first-unique-character-in-a-string](https://github.com/Stuti1011Sri/DSA_question/tree/master/0387-first-unique-character-in-a-string) |
 | [1512-number-of-good-pairs](https://github.com/Stuti1011Sri/DSA_question/tree/master/1512-number-of-good-pairs) |
 | [1854-maximum-population-year](https://github.com/Stuti1011Sri/DSA_question/tree/master/1854-maximum-population-year) |
@@ -283,4 +288,8 @@
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1095-find-in-mountain-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/1095-find-in-mountain-array) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Stuti1011Sri/DSA_question/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
