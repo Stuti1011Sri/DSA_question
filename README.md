@@ -17,6 +17,7 @@
 | [0066-plus-one](https://github.com/Stuti1011Sri/DSA_question/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Stuti1011Sri/DSA_question/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Stuti1011Sri/DSA_question/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0162-find-peak-element](https://github.com/Stuti1011Sri/DSA_question/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Stuti1011Sri/DSA_question/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0189-rotate-array) |
@@ -225,6 +226,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Stuti1011Sri/DSA_question/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Stuti1011Sri/DSA_question/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0392-is-subsequence](https://github.com/Stuti1011Sri/DSA_question/tree/master/0392-is-subsequence) |
 ## Quicksort
 |  |
