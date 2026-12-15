@@ -13,6 +13,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Stuti1011Sri/DSA_question/tree/master/0035-search-insert-position) |
+| [0041-first-missing-positive](https://github.com/Stuti1011Sri/DSA_question/tree/master/0041-first-missing-positive) |
 | [0053-maximum-subarray](https://github.com/Stuti1011Sri/DSA_question/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/Stuti1011Sri/DSA_question/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/Stuti1011Sri/DSA_question/tree/master/0075-sort-colors) |
@@ -186,6 +187,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0041-first-missing-positive](https://github.com/Stuti1011Sri/DSA_question/tree/master/0041-first-missing-positive) |
 | [0169-majority-element](https://github.com/Stuti1011Sri/DSA_question/tree/master/0169-majority-element) |
 | [0205-isomorphic-strings](https://github.com/Stuti1011Sri/DSA_question/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/Stuti1011Sri/DSA_question/tree/master/0217-contains-duplicate) |
