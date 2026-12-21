@@ -44,6 +44,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/Stuti1011Sri/DSA_question/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0977-squares-of-a-sorted-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/Stuti1011Sri/DSA_question/tree/master/0989-add-to-array-form-of-integer) |
+| [1051-height-checker](https://github.com/Stuti1011Sri/DSA_question/tree/master/1051-height-checker) |
 | [1095-find-in-mountain-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/1095-find-in-mountain-array) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Stuti1011Sri/DSA_question/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Stuti1011Sri/DSA_question/tree/master/1252-cells-with-odd-values-in-a-matrix) |
@@ -113,6 +114,7 @@
 | [0645-set-mismatch](https://github.com/Stuti1011Sri/DSA_question/tree/master/0645-set-mismatch) |
 | [0976-largest-perimeter-triangle](https://github.com/Stuti1011Sri/DSA_question/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0977-squares-of-a-sorted-array) |
+| [1051-height-checker](https://github.com/Stuti1011Sri/DSA_question/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Stuti1011Sri/DSA_question/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -271,6 +273,7 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Stuti1011Sri/DSA_question/tree/master/0075-sort-colors) |
+| [1051-height-checker](https://github.com/Stuti1011Sri/DSA_question/tree/master/1051-height-checker) |
 ## Sliding Window
 |  |
 | ------- |
@@ -303,6 +306,7 @@
 ## Counting Sort
 |  |
 | ------- |
+| [1051-height-checker](https://github.com/Stuti1011Sri/DSA_question/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Newton's Method
 |  |
