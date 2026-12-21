@@ -41,6 +41,7 @@
 | [0832-flipping-an-image](https://github.com/Stuti1011Sri/DSA_question/tree/master/0832-flipping-an-image) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/Stuti1011Sri/DSA_question/tree/master/0867-transpose-matrix) |
+| [0976-largest-perimeter-triangle](https://github.com/Stuti1011Sri/DSA_question/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0977-squares-of-a-sorted-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/Stuti1011Sri/DSA_question/tree/master/0989-add-to-array-form-of-integer) |
 | [1095-find-in-mountain-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/1095-find-in-mountain-array) |
@@ -110,6 +111,7 @@
 | [0455-assign-cookies](https://github.com/Stuti1011Sri/DSA_question/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Stuti1011Sri/DSA_question/tree/master/0628-maximum-product-of-three-numbers) |
 | [0645-set-mismatch](https://github.com/Stuti1011Sri/DSA_question/tree/master/0645-set-mismatch) |
+| [0976-largest-perimeter-triangle](https://github.com/Stuti1011Sri/DSA_question/tree/master/0976-largest-perimeter-triangle) |
 | [0977-squares-of-a-sorted-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Stuti1011Sri/DSA_question/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
@@ -127,6 +129,7 @@
 | [0367-valid-perfect-square](https://github.com/Stuti1011Sri/DSA_question/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Stuti1011Sri/DSA_question/tree/master/0441-arranging-coins) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Stuti1011Sri/DSA_question/tree/master/0628-maximum-product-of-three-numbers) |
+| [0976-largest-perimeter-triangle](https://github.com/Stuti1011Sri/DSA_question/tree/master/0976-largest-perimeter-triangle) |
 | [0989-add-to-array-form-of-integer](https://github.com/Stuti1011Sri/DSA_question/tree/master/0989-add-to-array-form-of-integer) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Stuti1011Sri/DSA_question/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Stuti1011Sri/DSA_question/tree/master/1252-cells-with-odd-values-in-a-matrix) |
@@ -250,6 +253,7 @@
 | [0011-container-with-most-water](https://github.com/Stuti1011Sri/DSA_question/tree/master/0011-container-with-most-water) |
 | [0455-assign-cookies](https://github.com/Stuti1011Sri/DSA_question/tree/master/0455-assign-cookies) |
 | [0680-valid-palindrome-ii](https://github.com/Stuti1011Sri/DSA_question/tree/master/0680-valid-palindrome-ii) |
+| [0976-largest-perimeter-triangle](https://github.com/Stuti1011Sri/DSA_question/tree/master/0976-largest-perimeter-triangle) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Stuti1011Sri/DSA_question/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 ## Dynamic Programming
 |  |
@@ -262,6 +266,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/Stuti1011Sri/DSA_question/tree/master/0075-sort-colors) |
 | [0455-assign-cookies](https://github.com/Stuti1011Sri/DSA_question/tree/master/0455-assign-cookies) |
+| [0976-largest-perimeter-triangle](https://github.com/Stuti1011Sri/DSA_question/tree/master/0976-largest-perimeter-triangle) |
 ## Bubble Sort
 |  |
 | ------- |
@@ -326,4 +331,8 @@
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/0287-find-the-duplicate-number) |
+## Polygons
+|  |
+| ------- |
+| [0976-largest-perimeter-triangle](https://github.com/Stuti1011Sri/DSA_question/tree/master/0976-largest-perimeter-triangle) |
 <!---LeetCode Topics End-->
