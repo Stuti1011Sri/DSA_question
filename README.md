@@ -66,6 +66,7 @@
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Stuti1011Sri/DSA_question/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1652-defuse-the-bomb](https://github.com/Stuti1011Sri/DSA_question/tree/master/1652-defuse-the-bomb) |
 | [1732-find-the-highest-altitude](https://github.com/Stuti1011Sri/DSA_question/tree/master/1732-find-the-highest-altitude) |
+| [1773-count-items-matching-a-rule](https://github.com/Stuti1011Sri/DSA_question/tree/master/1773-count-items-matching-a-rule) |
 | [1854-maximum-population-year](https://github.com/Stuti1011Sri/DSA_question/tree/master/1854-maximum-population-year) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Stuti1011Sri/DSA_question/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -254,6 +255,7 @@
 | [1108-defanging-an-ip-address](https://github.com/Stuti1011Sri/DSA_question/tree/master/1108-defanging-an-ip-address) |
 | [1528-shuffle-string](https://github.com/Stuti1011Sri/DSA_question/tree/master/1528-shuffle-string) |
 | [1678-goal-parser-interpretation](https://github.com/Stuti1011Sri/DSA_question/tree/master/1678-goal-parser-interpretation) |
+| [1773-count-items-matching-a-rule](https://github.com/Stuti1011Sri/DSA_question/tree/master/1773-count-items-matching-a-rule) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Stuti1011Sri/DSA_question/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Greedy
 |  |
