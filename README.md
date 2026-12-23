@@ -60,6 +60,7 @@
 | [1470-shuffle-the-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/Stuti1011Sri/DSA_question/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Stuti1011Sri/DSA_question/tree/master/1512-number-of-good-pairs) |
+| [1528-shuffle-string](https://github.com/Stuti1011Sri/DSA_question/tree/master/1528-shuffle-string) |
 | [1539-kth-missing-positive-number](https://github.com/Stuti1011Sri/DSA_question/tree/master/1539-kth-missing-positive-number) |
 | [1572-matrix-diagonal-sum](https://github.com/Stuti1011Sri/DSA_question/tree/master/1572-matrix-diagonal-sum) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Stuti1011Sri/DSA_question/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
@@ -251,6 +252,7 @@
 | [0392-is-subsequence](https://github.com/Stuti1011Sri/DSA_question/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/Stuti1011Sri/DSA_question/tree/master/0680-valid-palindrome-ii) |
 | [1108-defanging-an-ip-address](https://github.com/Stuti1011Sri/DSA_question/tree/master/1108-defanging-an-ip-address) |
+| [1528-shuffle-string](https://github.com/Stuti1011Sri/DSA_question/tree/master/1528-shuffle-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Stuti1011Sri/DSA_question/tree/master/1832-check-if-the-sentence-is-pangram) |
 ## Greedy
 |  |
