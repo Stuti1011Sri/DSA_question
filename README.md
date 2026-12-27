@@ -74,6 +74,7 @@
 | [2778-sum-of-squares-of-special-elements](https://github.com/Stuti1011Sri/DSA_question/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2965-find-missing-and-repeated-values](https://github.com/Stuti1011Sri/DSA_question/tree/master/2965-find-missing-and-repeated-values) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Stuti1011Sri/DSA_question/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3033-modify-the-matrix](https://github.com/Stuti1011Sri/DSA_question/tree/master/3033-modify-the-matrix) |
 ## Two Pointers
 |  |
 | ------- |
@@ -203,6 +204,7 @@
 | [1572-matrix-diagonal-sum](https://github.com/Stuti1011Sri/DSA_question/tree/master/1572-matrix-diagonal-sum) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/Stuti1011Sri/DSA_question/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [2965-find-missing-and-repeated-values](https://github.com/Stuti1011Sri/DSA_question/tree/master/2965-find-missing-and-repeated-values) |
+| [3033-modify-the-matrix](https://github.com/Stuti1011Sri/DSA_question/tree/master/3033-modify-the-matrix) |
 ## Simulation
 |  |
 | ------- |
