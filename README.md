@@ -145,6 +145,7 @@
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/Stuti1011Sri/DSA_question/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/Stuti1011Sri/DSA_question/tree/master/1512-number-of-good-pairs) |
 | [2965-find-missing-and-repeated-values](https://github.com/Stuti1011Sri/DSA_question/tree/master/2965-find-missing-and-repeated-values) |
+| [3894-traffic-signal-color](https://github.com/Stuti1011Sri/DSA_question/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -210,6 +211,7 @@
 | [0867-transpose-matrix](https://github.com/Stuti1011Sri/DSA_question/tree/master/0867-transpose-matrix) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/Stuti1011Sri/DSA_question/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1389-create-target-array-in-the-given-order](https://github.com/Stuti1011Sri/DSA_question/tree/master/1389-create-target-array-in-the-given-order) |
+| [3894-traffic-signal-color](https://github.com/Stuti1011Sri/DSA_question/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -260,6 +262,7 @@
 | [1678-goal-parser-interpretation](https://github.com/Stuti1011Sri/DSA_question/tree/master/1678-goal-parser-interpretation) |
 | [1773-count-items-matching-a-rule](https://github.com/Stuti1011Sri/DSA_question/tree/master/1773-count-items-matching-a-rule) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Stuti1011Sri/DSA_question/tree/master/1832-check-if-the-sentence-is-pangram) |
+| [3894-traffic-signal-color](https://github.com/Stuti1011Sri/DSA_question/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
